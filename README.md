@@ -7,7 +7,7 @@ I built this Python capstone to help me plan virtual machines for my homelab. Th
 On Windows, open PowerShell in the folder containing the script and run:
 
 ```powershell
-py .\VM-RAM-checker.py
+uv run --locked .\VM-RAM-checker.py
 ```
 
 Enter the server details, the number of VMs you want to add, and the RAM each VM needs. Enter `y` to check another server or `n` to exit.
